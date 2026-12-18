@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Vereda Records</title>
+  <link rel="icon" href="img/logo.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&family=Yellowtail&display=swap" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+  <!-- ===== BANNER (arriba; en Extra Small fijo abajo con X) ===== -->
+  <div class="banner-oferta" id="bannerOferta">
+    <div class="container-fluid ancho d-flex align-items-center justify-content-center gap-2">
+      <p class="mb-0"><i class="bi bi-tag-fill"></i> <strong>Rebajas de enero:</strong> −20% en toda la segunda mano hasta el 31 de enero</p>
+      <button type="button" class="btn-close btn-close-white d-sm-none ms-auto" id="cerrarBanner" aria-label="Cerrar banner"></button>
+    </div>
+  </div>
+
+  <!-- ===== CABECERA (idéntica en todas las páginas salvo el elemento activo) ===== -->
+  <header class="cabecera sticky-top" id="cabecera">
+    <div class="container-fluid ancho cabecera-principal">
+      <a class="logo" href="index.html"><img src="img/logo.png" alt="Vereda Records"></a>
+      <form action="catalogo.html" method="get" class="buscador-cabecera d-none d-md-flex">
+        <i class="bi bi-search"></i>
+        <input type="search" name="q" placeholder="Busca entre miles de vinilos: artista, disco…" aria-label="Buscar vinilo">
+        <button type="submit">Buscar</button>
+      </form>
+      <div class="cabecera-info d-none d-lg-flex">
+        <span class="punto-abierto"></span>
+        <div><strong>Abierto hoy</strong><br><small>Alcorcón · hasta las 21:00</small></div>
+      </div>
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+    <nav class="navbar navbar-expand-lg menu">
+      <div class="container-fluid ancho">
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <form action="catalogo.html" method="get" class="buscador-cabecera d-md-none my-3">
+            <i class="bi bi-search"></i>
+            <input type="search" name="q" placeholder="Busca un vinilo" aria-label="Buscar vinilo">
+          </form>
+          <ul class="navbar-nav w-100 justify-content-between">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html"><i class="bi bi-house"></i> Inicio</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="novedades.html" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-stars"></i> Novedades</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="novedades.html">Todas las novedades</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="novedades.html#rap">Rap</a></li>
+                <li><a class="dropdown-item" href="novedades.html#pop">Pop</a></li>
+                <li><a class="dropdown-item" href="novedades.html#indie">Indie y folk</a></li>
+                <li><a class="dropdown-item" href="novedades.html#flamenco">Flamenco</a></li>
+                <li><a class="dropdown-item" href="novedades.html#rock">Rock</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html"><i class="bi bi-search"></i> Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="tienda.html"><i class="bi bi-shop"></i> La tienda</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html"><i class="bi bi-journal-text"></i> Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html"><i class="bi bi-envelope"></i> Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="contenido">
+
+  <!-- ===== CARRUSEL QUE OCUPA EL 100% DEL VIEWPORT ===== -->
+  <div id="carruselInicio" class="carousel slide carousel-fade carrusel-completo" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+      <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+      <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/carrusel1.jpg" class="d-block w-100" alt="Cajas de vinilos en la tienda">
+        <div class="carousel-caption texto-carrusel">
+          <span class="etiqueta-carrusel">En la tienda</span>
+          <h1>Música que se toca</h1>
+          <h3>Más de 10.000 vinilos nuevos, reediciones y segunda mano en pleno centro de Alcorcón.</h3>
+          <a href="novedades.html" class="btn btn-vereda btn-lg mt-2">Ver novedades <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/carrusel2.jpg" class="d-block w-100" alt="Persona escuchando un disco con cascos en la tienda">
+        <div class="carousel-caption texto-carrusel">
+          <span class="etiqueta-carrusel">Zona de escucha</span>
+          <h1>Escucha antes de llevártelo</h1>
+          <h3>Cuatro tocadiscos libres para que pinches lo que quieras, sin prisa.</h3>
+          <a href="tienda.html" class="btn btn-vereda btn-lg mt-2">Conoce la tienda <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/carrusel3.jpg" class="d-block w-100" alt="Concierto acústico dentro de la tienda">
+        <div class="carousel-caption texto-carrusel">
+          <span class="etiqueta-carrusel">Enero en Vereda</span>
+          <h1>Directos entre discos</h1>
+          <h3>Presentaciones, firmas y sesiones de escucha todos los meses. Entrada libre.</h3>
+          <a href="tienda.html#eventos" class="btn btn-vereda btn-lg mt-2">Ver eventos <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+
+  <main>
+    <!-- ===== GÉNEROS (fila horizontal) ===== -->
+    <section class="container-fluid ancho seccion">
+      <div class="titulo-seccion"><div><h2>Rebusca por género</h2></div><a href="novedades.html" class="enlace-flecha">Ver todo <i class="bi bi-chevron-right"></i></a></div>
+      <div class="generos">
+        <a href="novedades.html#rap" class="genero">
+          <img src="img/genero-rap.jpg" alt="Discos de Rap">
+          <span class="genero-nombre">Rap</span>
+          <span class="genero-cuantos">Ver discos <i class="bi bi-arrow-right"></i></span>
+        </a>
+        <a href="novedades.html#pop" class="genero">
+          <img src="img/genero-pop.jpg" alt="Discos de Pop">
+          <span class="genero-nombre">Pop</span>
+          <span class="genero-cuantos">Ver discos <i class="bi bi-arrow-right"></i></span>
+        </a>
+        <a href="novedades.html#indie" class="genero">
+          <img src="img/genero-indie.jpg" alt="Discos de Indie y folk">
+          <span class="genero-nombre">Indie y folk</span>
+          <span class="genero-cuantos">Ver discos <i class="bi bi-arrow-right"></i></span>
+        </a>
+        <a href="novedades.html#flamenco" class="genero">
+          <img src="img/genero-flamenco.jpg" alt="Discos de Flamenco">
+          <span class="genero-nombre">Flamenco</span>
+          <span class="genero-cuantos">Ver discos <i class="bi bi-arrow-right"></i></span>
+        </a>
+        <a href="novedades.html#rock" class="genero">
+          <img src="img/genero-rock.jpg" alt="Discos de Rock">
+          <span class="genero-nombre">Rock</span>
+          <span class="genero-cuantos">Ver discos <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== DESTACADOS (fila horizontal con flechas) ===== -->
+    <section class="container-fluid ancho seccion">
+      <div class="titulo-seccion"><div><h2>Productos destacados</h2><p class="subtitulo-seccion">Los que más recomendamos en el mostrador</p></div><a href="novedades.html" class="enlace-flecha">Todos los productos <i class="bi bi-chevron-right"></i></a></div>
+      <div class="fila-envoltorio">
+        <button type="button" class="flecha-fila izquierda" data-fila="filaDestacados" data-direccion="-1" aria-label="Anteriores"><i class="bi bi-chevron-left"></i></button>
+        <div class="fila-horizontal" id="filaDestacados">
+        <div class="fila-item">
+          <article class="producto" data-artista="Jeff Buckley" data-titulo="Grace" data-precio="32,90" data-estado="Reedición" data-genero="Rock" data-descripcion="El único disco de estudio que terminó. Incluye su versión de «Hallelujah».">
+            <div class="producto-imagen">
+              <img src="img/disco-grace.jpg" alt="Portada de Grace, de Jeff Buckley" loading="lazy">
+              <span class="sello-estado reedicion">Reedición</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Jeff Buckley</p>
+            <h3 class="producto-titulo">Grace</h3>
+            <p class="producto-precio">32,90 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Diego 900" data-titulo="La espalda del sol" data-precio="29,90" data-estado="Nuevo" data-genero="Rap" data-descripcion="Rap en español de los que hay que escuchar de principio a fin.">
+            <div class="producto-imagen">
+              <img src="img/disco-la-espalda-del-sol.jpg" alt="Portada de La espalda del sol, de Diego 900" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Diego 900</p>
+            <h3 class="producto-titulo">La espalda del sol</h3>
+            <p class="producto-precio">29,90 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Billie Eilish" data-titulo="Hit Me Hard and Soft" data-precio="36,90" data-estado="Nuevo" data-genero="Pop" data-descripcion="Su tercer disco, producido otra vez con Finneas. Vinilo de 180 gramos.">
+            <div class="producto-imagen">
+              <img src="img/disco-hit-me-hard-and-soft.jpg" alt="Portada de Hit Me Hard and Soft, de Billie Eilish" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Billie Eilish</p>
+            <h3 class="producto-titulo">Hit Me Hard and Soft</h3>
+            <p class="producto-precio">36,90 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Elliott Smith" data-titulo="Either/Or" data-precio="29,90" data-estado="Reedición" data-genero="Indie y folk" data-descripcion="Guitarra, voz y canciones tristes que suenan a madrugada. Edición ampliada.">
+            <div class="producto-imagen">
+              <img src="img/disco-either-or.jpg" alt="Portada de Either/Or, de Elliott Smith" loading="lazy">
+              <span class="sello-estado reedicion">Reedición</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Elliott Smith</p>
+            <h3 class="producto-titulo">Either/Or</h3>
+            <p class="producto-precio">29,90 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Phoebe Bridgers" data-titulo="Punisher" data-precio="28,90" data-estado="Nuevo" data-genero="Indie y folk" data-descripcion="Folk melancólico con trompetas y un final que se te queda dentro.">
+            <div class="producto-imagen">
+              <img src="img/disco-punisher.jpg" alt="Portada de Punisher, de Phoebe Bridgers" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Phoebe Bridgers</p>
+            <h3 class="producto-titulo">Punisher</h3>
+            <p class="producto-precio">28,90 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Ralphie Choo" data-titulo="Supernova" data-precio="29,90" data-estado="Nuevo" data-genero="Pop" data-descripcion="Debut del productor madrileño: flamenco, pop y canción de autor mezclados.">
+            <div class="producto-imagen">
+              <img src="img/disco-supernova.jpg" alt="Portada de Supernova, de Ralphie Choo" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Ralphie Choo</p>
+            <h3 class="producto-titulo">Supernova</h3>
+            <p class="producto-precio">29,90 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Radiohead" data-titulo="OK Computer" data-precio="34,90" data-estado="Reedición" data-genero="Rock" data-descripcion="Doble vinilo del disco que cambió el rock de los noventa.">
+            <div class="producto-imagen">
+              <img src="img/disco-ok-computer.jpg" alt="Portada de OK Computer, de Radiohead" loading="lazy">
+              <span class="sello-estado reedicion">Reedición</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Radiohead</p>
+            <h3 class="producto-titulo">OK Computer</h3>
+            <p class="producto-precio">34,90 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Arctic Monkeys" data-titulo="AM" data-precio="29,90" data-estado="Nuevo" data-genero="Rock" data-descripcion="Guitarras pesadas y estribillos de madrugada. Incluye «Do I Wanna Know?».">
+            <div class="producto-imagen">
+              <img src="img/disco-am.jpg" alt="Portada de AM, de Arctic Monkeys" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Arctic Monkeys</p>
+            <h3 class="producto-titulo">AM</h3>
+            <p class="producto-precio">29,90 €</p>
+          </article>
+        </div>
+        </div>
+        <button type="button" class="flecha-fila derecha" data-fila="filaDestacados" data-direccion="1" aria-label="Siguientes"><i class="bi bi-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <!-- ===== DISCO DE LA SEMANA (banner horizontal) ===== -->
+    <section class="container-fluid ancho seccion">
+      <div class="banner-semana">
+        <div class="banner-semana-imagen">
+          <img src="img/disco-la-espalda-del-sol.jpg" alt="Portada de La espalda del sol, de Diego 900">
+        </div>
+        <div class="banner-semana-texto">
+          <p class="banner-semana-etiqueta">Disco de la semana</p>
+          <h2>Diego 900</h2>
+          <h3>La espalda del sol</h3>
+          <p>Esta semana no para de sonar en la tienda. Un disco de rap para escuchar entero, sin saltar canciones, y que en vinilo suena todavía más cálido.</p>
+          <div class="d-flex flex-wrap gap-3 align-items-center">
+            <a href="catalogo.html?q=Diego%20900" class="btn btn-vereda">Ver sus ediciones en vinilo</a>
+            <span class="banner-semana-precio">29,90 €</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOVEDADES ===== -->
+    <section class="container-fluid ancho seccion">
+      <div class="titulo-seccion"><div><h2>Novedades</h2><p class="subtitulo-seccion">Lo último que ha entrado en la tienda</p></div><a href="novedades.html" class="enlace-flecha">Todas las novedades <i class="bi bi-chevron-right"></i></a></div>
+      <div class="row g-4">
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="rap" data-precio="29,90" data-titulo="La espalda del sol" data-orden="0">
+          <article class="producto" data-artista="Diego 900" data-titulo="La espalda del sol" data-precio="29,90" data-estado="Nuevo" data-genero="Rap" data-descripcion="Rap en español de los que hay que escuchar de principio a fin.">
+            <div class="producto-imagen">
+              <img src="img/disco-la-espalda-del-sol.jpg" alt="Portada de La espalda del sol, de Diego 900" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Diego 900</p>
+            <h3 class="producto-titulo">La espalda del sol</h3>
+            <p class="producto-precio">29,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="pop" data-precio="36,90" data-titulo="Hit Me Hard and Soft" data-orden="1">
+          <article class="producto" data-artista="Billie Eilish" data-titulo="Hit Me Hard and Soft" data-precio="36,90" data-estado="Nuevo" data-genero="Pop" data-descripcion="Su tercer disco, producido otra vez con Finneas. Vinilo de 180 gramos.">
+            <div class="producto-imagen">
+              <img src="img/disco-hit-me-hard-and-soft.jpg" alt="Portada de Hit Me Hard and Soft, de Billie Eilish" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Billie Eilish</p>
+            <h3 class="producto-titulo">Hit Me Hard and Soft</h3>
+            <p class="producto-precio">36,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="rock" data-precio="32,90" data-titulo="Grace" data-orden="2">
+          <article class="producto" data-artista="Jeff Buckley" data-titulo="Grace" data-precio="32,90" data-estado="Reedición" data-genero="Rock" data-descripcion="El único disco de estudio que terminó. Incluye su versión de «Hallelujah».">
+            <div class="producto-imagen">
+              <img src="img/disco-grace.jpg" alt="Portada de Grace, de Jeff Buckley" loading="lazy">
+              <span class="sello-estado reedicion">Reedición</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Jeff Buckley</p>
+            <h3 class="producto-titulo">Grace</h3>
+            <p class="producto-precio">32,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="indie" data-precio="29,90" data-titulo="Either/Or" data-orden="3">
+          <article class="producto" data-artista="Elliott Smith" data-titulo="Either/Or" data-precio="29,90" data-estado="Reedición" data-genero="Indie y folk" data-descripcion="Guitarra, voz y canciones tristes que suenan a madrugada. Edición ampliada.">
+            <div class="producto-imagen">
+              <img src="img/disco-either-or.jpg" alt="Portada de Either/Or, de Elliott Smith" loading="lazy">
+              <span class="sello-estado reedicion">Reedición</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Elliott Smith</p>
+            <h3 class="producto-titulo">Either/Or</h3>
+            <p class="producto-precio">29,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="indie" data-precio="28,90" data-titulo="Punisher" data-orden="4">
+          <article class="producto" data-artista="Phoebe Bridgers" data-titulo="Punisher" data-precio="28,90" data-estado="Nuevo" data-genero="Indie y folk" data-descripcion="Folk melancólico con trompetas y un final que se te queda dentro.">
+            <div class="producto-imagen">
+              <img src="img/disco-punisher.jpg" alt="Portada de Punisher, de Phoebe Bridgers" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Phoebe Bridgers</p>
+            <h3 class="producto-titulo">Punisher</h3>
+            <p class="producto-precio">28,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="pop" data-precio="29,90" data-titulo="Supernova" data-orden="5">
+          <article class="producto" data-artista="Ralphie Choo" data-titulo="Supernova" data-precio="29,90" data-estado="Nuevo" data-genero="Pop" data-descripcion="Debut del productor madrileño: flamenco, pop y canción de autor mezclados.">
+            <div class="producto-imagen">
+              <img src="img/disco-supernova.jpg" alt="Portada de Supernova, de Ralphie Choo" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Ralphie Choo</p>
+            <h3 class="producto-titulo">Supernova</h3>
+            <p class="producto-precio">29,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="rock" data-precio="29,90" data-titulo="AM" data-orden="16">
+          <article class="producto" data-artista="Arctic Monkeys" data-titulo="AM" data-precio="29,90" data-estado="Nuevo" data-genero="Rock" data-descripcion="Guitarras pesadas y estribillos de madrugada. Incluye «Do I Wanna Know?».">
+            <div class="producto-imagen">
+              <img src="img/disco-am.jpg" alt="Portada de AM, de Arctic Monkeys" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Arctic Monkeys</p>
+            <h3 class="producto-titulo">AM</h3>
+            <p class="producto-precio">29,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="rock" data-precio="34,90" data-titulo="OK Computer" data-orden="6">
+          <article class="producto" data-artista="Radiohead" data-titulo="OK Computer" data-precio="34,90" data-estado="Reedición" data-genero="Rock" data-descripcion="Doble vinilo del disco que cambió el rock de los noventa.">
+            <div class="producto-imagen">
+              <img src="img/disco-ok-computer.jpg" alt="Portada de OK Computer, de Radiohead" loading="lazy">
+              <span class="sello-estado reedicion">Reedición</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Radiohead</p>
+            <h3 class="producto-titulo">OK Computer</h3>
+            <p class="producto-precio">34,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="pop" data-precio="31,90" data-titulo="DAISY" data-orden="12">
+          <article class="producto" data-artista="Rusowsky" data-titulo="DAISY" data-precio="31,90" data-estado="Nuevo" data-genero="Pop" data-descripcion="El primer largo del madrileño, entre el pop de dormitorio y la electrónica.">
+            <div class="producto-imagen">
+              <img src="img/disco-daisy.jpg" alt="Portada de DAISY, de Rusowsky" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Rusowsky</p>
+            <h3 class="producto-titulo">DAISY</h3>
+            <p class="producto-precio">31,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="indie" data-precio="26,00" data-titulo="XO" data-orden="9">
+          <article class="producto" data-artista="Elliott Smith" data-titulo="XO" data-precio="26,00" data-estado="Segunda mano" data-genero="Indie y folk" data-descripcion="Su primer disco con una gran discográfica, con «Waltz #2» y «Baby Britain».">
+            <div class="producto-imagen">
+              <img src="img/disco-xo.jpg" alt="Portada de XO, de Elliott Smith" loading="lazy">
+              <span class="sello-estado segunda">Segunda mano</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Elliott Smith</p>
+            <h3 class="producto-titulo">XO</h3>
+            <p class="producto-precio">26,00 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="rap" data-precio="27,90" data-titulo="Calambre" data-orden="15">
+          <article class="producto" data-artista="Nathy Peluso" data-titulo="Calambre" data-precio="27,90" data-estado="Nuevo" data-genero="Rap" data-descripcion="Salsa, rap y soul en el primer largo de la argentina afincada en Madrid.">
+            <div class="producto-imagen">
+              <img src="img/disco-calambre.jpg" alt="Portada de Calambre, de Nathy Peluso" loading="lazy">
+              <span class="sello-estado nuevo">Nuevo</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Nathy Peluso</p>
+            <h3 class="producto-titulo">Calambre</h3>
+            <p class="producto-precio">27,90 €</p>
+          </article>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3 col-xxl-2 tarjeta-disco" data-filtro="flamenco" data-precio="24,90" data-titulo="La leyenda del tiempo" data-orden="14">
+          <article class="producto" data-artista="Camarón de la Isla" data-titulo="La leyenda del tiempo" data-precio="24,90" data-estado="Reedición" data-genero="Flamenco" data-descripcion="Flamenco y rock en 1979, con letras de Lorca. Un antes y un después.">
+            <div class="producto-imagen">
+              <img src="img/disco-la-leyenda-del-tiempo.jpg" alt="Portada de La leyenda del tiempo, de Camarón de la Isla" loading="lazy">
+              <span class="sello-estado reedicion">Reedición</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Camarón de la Isla</p>
+            <h3 class="producto-titulo">La leyenda del tiempo</h3>
+            <p class="producto-precio">24,90 €</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SEGUNDA MANO (fila horizontal) ===== -->
+    <section class="seccion seccion-oscura">
+      <div class="container-fluid ancho">
+        <div class="titulo-seccion"><div><h2>Joyas de segunda mano</h2><p class="subtitulo-seccion">Revisadas y limpiadas una a una</p></div><a href="novedades.html" class="enlace-flecha">Ver más <i class="bi bi-chevron-right"></i></a></div>
+      <div class="fila-envoltorio">
+        <button type="button" class="flecha-fila izquierda" data-fila="filaSegunda" data-direccion="-1" aria-label="Anteriores"><i class="bi bi-chevron-left"></i></button>
+        <div class="fila-horizontal" id="filaSegunda">
+        <div class="fila-item">
+          <article class="producto" data-artista="Nirvana" data-titulo="Nevermind" data-precio="22,00" data-estado="Segunda mano" data-genero="Rock" data-descripcion="Edición europea revisada y limpiada. Suena como el primer día.">
+            <div class="producto-imagen">
+              <img src="img/disco-nevermind.jpg" alt="Portada de Nevermind, de Nirvana" loading="lazy">
+              <span class="sello-estado segunda">Segunda mano</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Nirvana</p>
+            <h3 class="producto-titulo">Nevermind</h3>
+            <p class="producto-precio">22,00 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Billie Eilish" data-titulo="Happier Than Ever" data-precio="24,00" data-estado="Segunda mano" data-genero="Pop" data-descripcion="Doble vinilo en muy buen estado. La portada tiene un pequeño roce.">
+            <div class="producto-imagen">
+              <img src="img/disco-happier-than-ever.jpg" alt="Portada de Happier Than Ever, de Billie Eilish" loading="lazy">
+              <span class="sello-estado segunda">Segunda mano</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Billie Eilish</p>
+            <h3 class="producto-titulo">Happier Than Ever</h3>
+            <p class="producto-precio">24,00 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Elliott Smith" data-titulo="XO" data-precio="26,00" data-estado="Segunda mano" data-genero="Indie y folk" data-descripcion="Su primer disco con una gran discográfica, con «Waltz #2» y «Baby Britain».">
+            <div class="producto-imagen">
+              <img src="img/disco-xo.jpg" alt="Portada de XO, de Elliott Smith" loading="lazy">
+              <span class="sello-estado segunda">Segunda mano</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Elliott Smith</p>
+            <h3 class="producto-titulo">XO</h3>
+            <p class="producto-precio">26,00 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Phoebe Bridgers" data-titulo="Stranger in the Alps" data-precio="21,00" data-estado="Segunda mano" data-genero="Indie y folk" data-descripcion="Su debut, con «Motion Sickness». Copia casi nueva con encarte original.">
+            <div class="producto-imagen">
+              <img src="img/disco-stranger-in-the-alps.jpg" alt="Portada de Stranger in the Alps, de Phoebe Bridgers" loading="lazy">
+              <span class="sello-estado segunda">Segunda mano</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Phoebe Bridgers</p>
+            <h3 class="producto-titulo">Stranger in the Alps</h3>
+            <p class="producto-precio">21,00 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Fleetwood Mac" data-titulo="Rumours" data-precio="25,00" data-estado="Segunda mano" data-genero="Rock" data-descripcion="Prensaje de los setenta. El disco de las rupturas que todo el mundo canta.">
+            <div class="producto-imagen">
+              <img src="img/disco-rumours.jpg" alt="Portada de Rumours, de Fleetwood Mac" loading="lazy">
+              <span class="sello-estado segunda">Segunda mano</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Fleetwood Mac</p>
+            <h3 class="producto-titulo">Rumours</h3>
+            <p class="producto-precio">25,00 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="The Velvet Underground" data-titulo="The Velvet Underground & Nico" data-precio="38,00" data-estado="Segunda mano" data-genero="Rock" data-descripcion="La portada del plátano de Warhol. Un disco que todo coleccionista busca.">
+            <div class="producto-imagen">
+              <img src="img/disco-velvet-underground-nico.jpg" alt="Portada de The Velvet Underground & Nico, de The Velvet Underground" loading="lazy">
+              <span class="sello-estado segunda">Segunda mano</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">The Velvet Underground</p>
+            <h3 class="producto-titulo">The Velvet Underground & Nico</h3>
+            <p class="producto-precio">38,00 €</p>
+          </article>
+        </div>
+        <div class="fila-item">
+          <article class="producto" data-artista="Los Planetas" data-titulo="Una semana en el motor de un autobús" data-precio="27,00" data-estado="Segunda mano" data-genero="Indie y folk" data-descripcion="El disco de cabecera del indie español de los noventa.">
+            <div class="producto-imagen">
+              <img src="img/disco-una-semana-en-el-motor.jpg" alt="Portada de Una semana en el motor de un autobús, de Los Planetas" loading="lazy">
+              <span class="sello-estado segunda">Segunda mano</span>
+              <button type="button" class="boton-vista-rapida" data-bs-toggle="modal" data-bs-target="#modalVistaRapida"><i class="bi bi-eye"></i> Vista rápida</button>
+            </div>
+            <p class="producto-artista">Los Planetas</p>
+            <h3 class="producto-titulo">Una semana en el motor de un autobús</h3>
+            <p class="producto-precio">27,00 €</p>
+          </article>
+        </div>
+        </div>
+        <button type="button" class="flecha-fila derecha" data-fila="filaSegunda" data-direccion="1" aria-label="Siguientes"><i class="bi bi-chevron-right"></i></button>
+      </div>
+      </div>
+    </section>
+
+    <!-- ===== DEL BLOG ===== -->
+    <section class="container-fluid ancho seccion">
+      <div class="titulo-seccion"><div><h2>Del blog</h2></div><a href="blog.html" class="enlace-flecha">Ir al blog <i class="bi bi-chevron-right"></i></a></div>
+      <div class="row g-4">
+        <div class="col-12 col-lg-6">
+          <a href="blog.html" class="articulo articulo-grande">
+            <img src="img/blog-tocadiscos.jpg" alt="Brazo de un tocadiscos sobre un vinilo">
+            <div class="articulo-texto">
+              <p class="articulo-fecha">12 de enero de 2027 · Consejos</p>
+              <h3>Cómo pinchar un disco sin rayarlo</h3>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-lg-6 d-flex flex-column gap-4">
+          <a href="blog.html" class="articulo articulo-lista">
+            <img src="img/blog-limpieza.jpg" alt="Cepillo de fibra de carbono sobre un vinilo">
+            <div><p class="articulo-fecha">5 de enero de 2027 · Cuidados</p><h3>Limpiar un vinilo en casa</h3><p class="texto-suave mb-0">Cepillo antes de cada escucha y limpieza húmeda cuando haga falta.</p></div>
+          </a>
+          <a href="blog.html" class="articulo articulo-lista">
+            <img src="img/blog-movida.jpg" alt="Discos de la Movida madrileña en una caja">
+            <div><p class="articulo-fecha">28 de diciembre de 2026 · Coleccionismo</p><h3>Cómo reconocer una primera edición</h3><p class="texto-suave mb-0">Matrices, sellos y depósito legal: las pistas que no fallan.</p></div>
+          </a>
+          <a href="blog.html" class="articulo articulo-lista">
+            <img src="img/blog-almacenar.jpg" alt="Vinilos guardados en vertical en una estantería">
+            <div><p class="articulo-fecha">20 de diciembre de 2026 · Cuidados</p><h3>Guárdalos siempre de pie</h3><p class="texto-suave mb-0">Por qué apilar discos en horizontal acaba deformándolos.</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VENTAJAS ===== -->
+    <section class="ventajas">
+      <div class="container-fluid ancho">
+        <div class="row g-4">
+          <div class="col-6 col-lg-3 ventaja"><i class="bi bi-headphones"></i><div><h3>Escucha en tienda</h3><p>Pon cualquier disco antes de llevártelo.</p></div></div>
+          <div class="col-6 col-lg-3 ventaja"><i class="bi bi-arrow-left-right"></i><div><h3>Compramos colecciones</h3><p>Tasación en el momento y pago al contado.</p></div></div>
+          <div class="col-6 col-lg-3 ventaja"><i class="bi bi-droplet"></i><div><h3>Segunda mano revisada</h3><p>Limpieza por ultrasonidos, disco a disco.</p></div></div>
+          <div class="col-6 col-lg-3 ventaja"><i class="bi bi-globe2"></i><div><h3>Importación</h3><p>Cualquier edición en unos 10 días.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  </div>
+
+  <!-- ===== MODAL DE VISTA RÁPIDA ===== -->
+  <div class="modal fade" id="modalVistaRapida" tabindex="-1" aria-labelledby="vrTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <button type="button" class="btn-close cerrar-flotante" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        <div class="row g-0">
+          <div class="col-12 col-md-6"><img src="" alt="" id="vrPortada" class="w-100 vr-portada"></div>
+          <div class="col-12 col-md-6 p-4 p-lg-5 d-flex flex-column">
+            <p class="producto-artista mb-1" id="vrArtista"></p>
+            <h3 class="vr-titulo" id="vrTitulo"></h3>
+            <p class="vr-precio" id="vrPrecio"></p>
+            <p class="mb-2"><span class="vr-dato" id="vrEstado"></span> <span class="vr-dato" id="vrGenero"></span></p>
+            <p id="vrDescripcion" class="texto-suave"></p>
+            <ul class="vr-lista">
+              <li><i class="bi bi-headphones"></i> Puedes escucharlo en la tienda antes de comprarlo</li>
+              <li><i class="bi bi-bag-check"></i> Te lo guardamos 48 horas si nos escribes</li>
+            </ul>
+            <a href="catalogo.html" id="vrBuscar" class="btn btn-vereda mt-auto">Ver todas sus ediciones en vinilo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="pie">
+    <div class="pie-boletin">
+      <div class="container-fluid ancho d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3">
+        <div>
+          <h3>Las novedades, antes que nadie</h3>
+          <p class="mb-0">Cada viernes te contamos qué discos han entrado en la tienda.</p>
+        </div>
+        <a href="contacto.html" class="btn btn-claro">Apúntate en la tienda <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="container-fluid ancho py-5">
+      <div class="row g-4">
+        <div class="col-12 col-lg-4">
+          <img src="img/logo.png" alt="Vereda Records" class="logo-pie">
+          <p class="mt-3">Tienda independiente de vinilos nuevos y de segunda mano en Alcorcón, Madrid. Rap, pop, indie, folk, rock y flamenco.</p>
+          <div class="redes d-flex gap-2">
+            <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://open.spotify.com" target="_blank" aria-label="Spotify"><i class="bi bi-spotify"></i></a>
+            <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.tiktok.com" target="_blank" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Vinilos</h5>
+          <ul>
+            <li><a href="novedades.html">Novedades</a></li>
+            <li><a href="novedades.html#rap">Rap</a></li>
+            <li><a href="novedades.html#indie">Indie</a></li>
+            <li><a href="novedades.html#flamenco">Flamenco</a></li>
+            <li><a href="catalogo.html">Buscador</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Vereda</h5>
+          <ul>
+            <li><a href="tienda.html">La tienda</a></li>
+            <li><a href="tienda.html#eventos">Eventos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-lg-4">
+          <h5>Visítanos</h5>
+          <p class="mb-1"><i class="bi bi-geo-alt"></i> Calle Mayor, Alcorcón, Madrid</p>
+          <p class="mb-1"><i class="bi bi-clock"></i> Martes a sábado: 11:00 – 21:00</p>
+          <p class="mb-1"><i class="bi bi-clock"></i> Domingo: 11:00 – 15:00 · Lunes cerrado</p>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center small mb-0">&copy; 2027 Vereda Records · Práctica final de Desarrollo Web</p>
+    </div>
+  </footer>
+
+  <!-- ===== AVISO DE COOKIES (modal que no se puede cerrar sin aceptar) ===== -->
+  <div class="modal fade" id="modalCookies" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="tituloCookies" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body p-4 p-md-5 text-center">
+          <img src="img/logo.png" alt="" class="logo-modal">
+          <h5 class="mt-4" id="tituloCookies">Antes de rebuscar entre nuestros discos</h5>
+          <p>Usamos una única cookie propia para recordar que has aceptado este aviso durante un año. No usamos cookies publicitarias ni compartimos tus datos.</p>
+          <button type="button" class="btn btn-vereda" id="botonAceptarCookies">Aceptar cookies</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/cookies.js"></script>
+  <script src="js/banner.js"></script>
+  <script src="js/cabecera.js"></script>
+  <script src="js/carruseles.js"></script>
+  <script src="js/vista-rapida.js"></script>
+</body>
+</html>
